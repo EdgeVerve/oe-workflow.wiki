@@ -57,7 +57,7 @@ We have adopted the camunda modeler and made necessary changes to add our attrib
 
 ### Access oe-workflow modeler via Public Portal
 The oe-cloud [demo-app](https://cassibank.oecloud.io/login) is hosted on public domain.
-* Login as **judith** with password **Edge@2017$**
+* Login as **test-user** with password **test-user**
 * Goto [designer] (https://cassibank.oecloud.io/designer)
 * Follow [How to use workflow guide](./how-to-use-workflow)
 
